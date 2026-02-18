@@ -1,0 +1,49 @@
+{
+  "name": "productlane-widget",
+  "version": "0.1.0",
+  "description": "Native React component library for Productlane — changelogs, feedback, and roadmap widgets",
+  "type": "module",
+  "main": "./dist/productlane-widget.cjs",
+  "module": "./dist/productlane-widget.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/productlane-widget.js"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/productlane-widget.cjs"
+      }
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && tsc --emitDeclarationOnly",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "clsx": "^2.1.0",
+    "tailwind-merge": "^2.6.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.5.0",
+    "vite": "^6.0.0",
+"@vitejs/plugin-react": "^4.3.0"
+  },
+  "dependencies": {
+    "clsx": "^2.1.0",
+    "tailwind-merge": "^2.6.0"
+  }
+}
